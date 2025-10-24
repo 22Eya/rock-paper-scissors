@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-card">
+            <h1 class="title">Rock Paper Scissors</h1>
+            <p class="subtitle">Choose your move and challenge the computer!</p>
+            
+            <div class="buttons-container">
+                <button class="game-btn rock-btn" onclick="
+                    const RandomNbr=Math.random();
+                    let cmpMove='  ';
+                    if (RandomNbr <= 1 / 3){
+                        cmpMove= 'rock';
+                    }
+                    else if (RandomNbr >1/3 &&RandomNbr<=2/3)
+                    {
+                        cmpMove='Paper';
+                    }
+                    else  {
+                        cmpMove='Scissors';
+                    }
+                    console.log(cmpMove);
+                    let res= '';
+                    if (cmpMove==='rock'){
+                        res='Tie.'
+                    }
+                    else if (cmpMove==='Paper'){
+                        res='You lose.'
+                    }
+                    else {
+                        res='you win.';
+                    }
+                    alert(`You picked rock. Computer picked ${cmpMove} .${res}`);
+                ">
+                    🪨 Rock
+                </button>
+
+                <button class="game-btn paper-btn" onclick="
+                    const RandomNbr=Math.random();
+                    let cmpMove='  ';
+                    if (RandomNbr <= 1 / 3){
+                        cmpMove= 'rock';
+                    }
+                    else if (RandomNbr >1/3 &&RandomNbr<=2/3)
+                    {
+                        cmpMove='Paper';
+                    }
+                    else  {
+                        cmpMove='Scissors';
+                    }
+                    console.log(cmpMove);
+                    let res= '';
+                    if (cmpMove==='rock'){
+                        res='you win.'
+                    }
+                    else if (cmpMove==='Paper'){
+                        res='You Tie.'
+                    }
+                    else {
+                        res='you Lose.';
+                    }
+                    alert(`You picked Paper. Computer picked ${cmpMove} .${res}`);
+                ">
+                    📄 Paper
+                </button>
+
+                <button class="game-btn scissors-btn" onclick="
+                    const RandomNbr=Math.random();
+                    let cmpMove='  ';
+                    if (RandomNbr <= 1 / 3){
+                        cmpMove= 'rock';
+                    }
+                    else if (RandomNbr >1/3 &&RandomNbr<=2/3)
+                    {
+                        cmpMove='Paper';
+                    }
+                    else  {
+                        cmpMove='Scissors';
+                    }
+                    console.log(cmpMove);
+                    let res= '';
+                    if (cmpMove==='rock'){
+                        res='you lose.'
+                    }
+                    else if (cmpMove==='Paper'){
+                        res='You win.'
+                    }
+                    else {
+                        res='Tie.';
+                    }
+                    alert(`You picked Scissors. Computer picked ${cmpMove} .${res}`);
+                ">
+                    ✂️ Scissors
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
